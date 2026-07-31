@@ -1,0 +1,15 @@
+# ключ RAWG API — ніколи не комітити
+rawg_key.txt
+
+# база ігор: генерується при першому запуску (games_seed.py) і росте при імпорті
+games_data.json
+
+# збірка PyInstaller
+build/
+dist/
+*.exe
+
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
